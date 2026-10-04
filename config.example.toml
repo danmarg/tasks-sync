@@ -1,0 +1,9 @@
+[caldav]
+url = "https://radicale.example.com/"
+username = "me"
+password = "secret"
+
+# Optional. Omit to mirror every Google task list to a same-named CalDAV todo list.
+[[lists]]
+google = "My Tasks"
+caldav = "Reminders"
